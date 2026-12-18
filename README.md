@@ -1,4 +1,6 @@
 # Vitruvian Tesla MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vitruviansoftware-vitruvian-tesla-mcp-9559bace/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vitruviansoftware-vitruvian-tesla-mcp-9559bace)
+
 
 > Check on and control a Tesla from a terminal (`teslactl`), from an AI agent
 > (Claude Code, Antigravity, OpenCode, Codex, Claude Desktop, Gemini CLI), or from Vitruvian Atrium, through Tesla's official Fleet API.
